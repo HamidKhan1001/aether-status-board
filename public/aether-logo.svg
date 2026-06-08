@@ -1,0 +1,39 @@
+<svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer hexagon mesh -->
+  <path
+    d="M20 3L35 12V28L20 37L5 28V12L20 3Z"
+    stroke="#6366f1"
+    stroke-width="1.5"
+    fill="none"
+    stroke-linejoin="round"
+  />
+  <!-- Inner mesh lines -->
+  <path
+    d="M20 3L20 37"
+    stroke="#818cf8"
+    stroke-width="0.75"
+    stroke-opacity="0.45"
+  />
+  <path
+    d="M5 12L35 28"
+    stroke="#818cf8"
+    stroke-width="0.75"
+    stroke-opacity="0.45"
+  />
+  <path
+    d="M35 12L5 28"
+    stroke="#818cf8"
+    stroke-width="0.75"
+    stroke-opacity="0.45"
+  />
+  <!-- Center node -->
+  <circle cx="20" cy="20" r="4" fill="#6366f1" />
+  <circle cx="20" cy="20" r="2" fill="#a5b4fc" />
+  <!-- Vertex nodes -->
+  <circle cx="20" cy="3" r="2" fill="#818cf8" />
+  <circle cx="35" cy="12" r="2" fill="#818cf8" />
+  <circle cx="35" cy="28" r="2" fill="#818cf8" />
+  <circle cx="20" cy="37" r="2" fill="#818cf8" />
+  <circle cx="5" cy="28" r="2" fill="#818cf8" />
+  <circle cx="5" cy="12" r="2" fill="#818cf8" />
+</svg>
